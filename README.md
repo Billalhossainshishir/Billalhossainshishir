@@ -1,14 +1,16 @@
 # Billal Hossain Shishir
 
-**Information Technology · Artificial Intelligence · Data · Software**
+**ICT graduate · Artificial Intelligence · IT support · Software and data engineering**
 
-I build practical AI applications, data platforms, security tools and backend systems using **Python and modern web technologies**. My work connects implementation with validation, testing, deployment and clear engineering evidence.
+I completed the requirements for my Bachelor of Information and Communication Technology at the University of Tasmania in 2026, majoring in Artificial Intelligence. Based in Hobart, I’m open to full-time IT support and graduate technology roles.
 
-[Projects](#flagship-projects) · [Technical Stack](#technical-stack) · [Experience](#industry--project-experience) · [LinkedIn](https://www.linkedin.com/in/billal-hossain-shishir-046a02358) · [Email](mailto:Billals@utas.edu.au)
+[Portfolio](https://billalhossain.com.au/) · [CV](https://billalhossain.com.au/Billal_Hossain_Shishir_CV.pdf) · [Projects](#flagship-projects) · [Technical Stack](#technical-stack) · [Experience](#industry--project-experience) · [LinkedIn](https://www.linkedin.com/in/billal-hossain-shishir-046a02358) · [Email](mailto:Billals@utas.edu.au)
 
 ---
 
 ## Flagship Projects
+
+These five demos use sample data in the browser. Each repository includes the corresponding backend and automated tests.
 
 ### 01 · [AI Helpdesk Copilot](https://github.com/Billalhossainshishir/ai-helpdesk-copilot)
 **Python · FastAPI · PostgreSQL · scikit-learn · JavaScript · pytest · Docker**
@@ -33,7 +35,7 @@ Smart-building IoT pipeline with validation, transformation, dead-letter persist
 
 Service-monitoring platform with repeated-failure detection, automatic incident creation and recovery, lifecycle events, operational metrics and optional helpdesk integration.
 
-**Evidence:** 5 monitored services · deterministic three-failure threshold · 9 automated backend tests.
+**Evidence:** 5 simulated services · deterministic three-failure threshold · 9 automated backend tests.
 
 [Live Demo](https://billalhossainshishir.github.io/network-monitoring-incident-system/) · [Repository](https://github.com/Billalhossainshishir/network-monitoring-incident-system)
 
@@ -51,7 +53,7 @@ Privacy-aware document integrity platform that stores fingerprints instead of do
 
 Australian technology-job analytics dashboard with curated sample data, transparent skill normalisation and explainable CV-to-role technical skill coverage.
 
-**Evidence:** 240 curated demo listings · 32 tracked skills · filterable analytics · tested comparison logic.
+**Evidence:** 240 generated demo listings · 32 tracked skills · filterable analytics · tested comparison logic.
 
 [Live Demo](https://billalhossainshishir.github.io/australian-job-intelligence-dashboard/) · [Repository](https://github.com/Billalhossainshishir/australian-job-intelligence-dashboard)
 
@@ -93,6 +95,6 @@ University of Tasmania
 
 ---
 
-### What I'm building toward
+### Professional development
 
-Graduate and junior opportunities across **machine learning, data, software and cloud**, with a focus on building reliable systems, measuring results and continuing to strengthen my engineering fundamentals.
+Currently studying for CompTIA A+.

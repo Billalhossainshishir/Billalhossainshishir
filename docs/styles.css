@@ -94,19 +94,6 @@ p {
   flex-shrink:0
 }
 
-.logo {
-  display:grid;
-  place-items:center;
-  width:42px;
-  height:42px;
-  background:#b6a1ff;
-  color:#17112d;
-  border-radius:12px;
-  font-size:20px;
-  font-weight:800;
-  letter-spacing:-1px
-}
-
 .brandcopy {
   display:flex;
   flex-direction:column;
@@ -470,6 +457,10 @@ p {
 .timeline p {
   margin:0;
   max-width:750px
+}
+
+.timeline + .engagement-grid {
+  margin-top:18px
 }
 
 .engagement-grid,.case-preview-grid {
